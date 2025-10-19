@@ -195,24 +195,32 @@
                                     <h6><i class="fas fa-info-circle"></i> Achievement Levels</h6>
                                     <div class="mt-2 d-flex flex-wrap">
                                         {% for level in achievement_levels %}
-                                            {% set bg_style = "background-color: #e7f1ff; border-radius: 4px;" %}
+                                            {% set badge_color = "rgba(13, 110, 253, 0.9)" %}
+                                            {% set bg_style = "background-color: rgba(13, 110, 253, 0.15); border-radius: 4px;" %}
                                             {% if level.color == 'success' %}
-                                                {% set bg_style = "background-color: #d1e7dd; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(25, 135, 84, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(25, 135, 84, 0.15); border-radius: 4px;" %}
                                             {% elif level.color == 'danger' %}
-                                                {% set bg_style = "background-color: #f8d7da; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(220, 53, 69, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(220, 53, 69, 0.15); border-radius: 4px;" %}
                                             {% elif level.color == 'warning' %}
-                                                {% set bg_style = "background-color: #fff3cd; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(255, 193, 7, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(255, 193, 7, 0.15); border-radius: 4px;" %}
                                             {% elif level.color == 'info' %}
-                                                {% set bg_style = "background-color: #cff4fc; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(13, 202, 240, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(13, 202, 240, 0.15); border-radius: 4px;" %}
                                             {% elif level.color == 'secondary' %}
-                                                {% set bg_style = "background-color: #e2e3e5; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(108, 117, 125, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(108, 117, 125, 0.15); border-radius: 4px;" %}
                                             {% elif level.color == 'dark' %}
-                                                {% set bg_style = "background-color: #d3d3d4; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(33, 37, 41, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(33, 37, 41, 0.15); border-radius: 4px;" %}
                                             {% elif level.color == 'light' %}
-                                                {% set bg_style = "background-color: #f8f9fa; border-radius: 4px;" %}
+                                                {% set badge_color = "rgba(248, 249, 250, 0.9)" %}
+                                                {% set bg_style = "background-color: rgba(248, 249, 250, 0.5); border-radius: 4px; border: 1px solid #dee2e6;" %}
                                             {% endif %}
                                             <div class="d-flex align-items-center mb-1 p-1 me-3" style="{{ bg_style }}">
-                                                <div class="badge bg-{{ level.color }} me-2" style="width: 20px; height: 20px;"></div>
+                                                <div class="me-2" style="width: 20px; height: 20px; background-color: {{ badge_color }}; border-radius: 3px;"></div>
                                                 <span>{{ level.name }} ({{ level.min_score }}% - {{ level.max_score }}%)</span>
                                             </div>
                                         {% endfor %}
