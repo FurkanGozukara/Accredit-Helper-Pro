@@ -1,3 +1,13 @@
+## SECourses notice
+
+The SECourses app, installers and files in this repository must be used together with the related Patreon post:
+https://www.patreon.com/c/SECourses
+
+For any other use, ask first through the About page:
+https://furkangozukara.com/about/
+
+---
+
 # Accredit Helper Pro
 
 **Accredit Helper Pro** is a comprehensive tool designed for educational institutions to manage course data, track student performance against learning outcomes (POs and COs), and streamline the accreditation assessment process (e.g., ABET, MÜDEK).
