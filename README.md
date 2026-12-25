@@ -1,3 +1,75 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Accredit Helper Pro: ABET and MÜDEK Outcome Reports From Exam Scores
+
+**Accreditation software for universities: link exam questions to course and program outcomes, enter scores and get ABET or MÜDEK style achievement reports.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=B6E9IF8SkoA"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **Made for SECourses Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
+Accredit Helper Pro is a web app by SECourses that runs on your own computer. It connects each exam question to course outcomes (CO) and program outcomes (PO), then calculates how well students reached them, for one course or for the whole program.
+
+It is available in the SECourses Patreon shop in two versions: [for one department, all staff included](https://www.patreon.com/SECourses/shop/accredit-helper-pro-10x-speed-up-your-1440486) and [for a whole university or institution](https://www.patreon.com/SECourses/shop/accredit-helper-pro-university-wide-1440509). Both come with app updates for life.
+
+## What you get
+
+- Course outcomes, program outcomes, exam weights and question links in one place
+- Absolute and relative success rates, with your own achievement levels
+- Makeup exams, mandatory exams, attendance and student exclusion are part of the calculation
+- Program-wide analysis across all courses, with charts
+- Reports and exports as PDF, CSV and Excel
+- Backup, restore and merging of data from colleagues
+- Works without internet after the installation, with optional remote access through a Cloudflare link
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B6E9IF8SkoA"><img src="https://img.youtube.com/vi/B6E9IF8SkoA/maxresdefault.jpg" width="100%" alt="Accreditation Made Easy: Program Outcome Reports From Your Exam Scores"></a><br><a href="https://www.youtube.com/watch?v=B6E9IF8SkoA"><b>Accreditation Made Easy: Program Outcome Reports From Your Exam Scores</b></a><br><a href="https://furkangozukara.com/videos/make-accreditation-10x-easier-exam-questions-to-program-outcomes-in/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Software Engineering Full Course: Requirements, Design, Testing & Delivery (14 Lectures)](https://furkangozukara.com/playlists/software-engineering-full-course-requirements-design-testing-delivery/): Learn software engineering with this free 14-lecture full course: requirements, UML-style modeling, software architecture, Git and code review, testing.
+- [Artificial Intelligence (AI) and Machine Learning (ML) Full Course with C# Examples 👨‍💻 (FREE)](https://furkangozukara.com/playlists/artificial-intelligence-ai-and-machine-learning-ml-full-course-with-c/): A free artificial intelligence (AI) and machine learning (ML) course with practical C# examples: decision trees, KNN, perceptron.
+
+## ❓ Questions and answers
+
+**Where can I get Accredit Helper Pro?**
+
+From the SECourses Patreon shop: the [department version](https://www.patreon.com/SECourses/shop/accredit-helper-pro-10x-speed-up-your-1440486) or the [university-wide version](https://www.patreon.com/SECourses/shop/accredit-helper-pro-university-wide-1440509).
+
+**How do I calculate program outcomes from exam scores?**
+
+Define the program and course outcomes, link every exam question to its outcomes, and enter the student scores. The app then calculates the achievement of each outcome for the course and for the program.
+
+**Which accreditation systems does it help with?**
+
+It is made for outcome-based assessment such as ABET and MÜDEK. The full list of supported accreditations is on this page below.
+
+**Is student data sent to a server?**
+
+The app and its database run on your own computer. Remote access is optional and you start it yourself.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Accredit Helper Pro
 
 **Accredit Helper Pro** is a comprehensive tool designed for educational institutions to manage course data, track student performance against learning outcomes (POs and COs), and streamline the accreditation assessment process (e.g., Bologna, WFME, IEA Accords, ENQA, AACSB International, NQFs, CanMEDS Framework, ABET, MÜDEK and more). Al rights reserved.
